@@ -3,9 +3,261 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
+	<title>E-Learning HUB</title>
+
+	<!-- Bootstrap -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+	<!-- CSS External -->
+	<link rel="stylesheet" type="text/css" href="./index.css">
+
 </head>
 <body>
+
+<!-- Navigation Menu -->
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+  <a class="navbar-brand" href="#home">E-Learning HUB</a>
+
+  <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarMenu">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#introduction">Intro</a></li>
+      <li class="nav-item"><a class="nav-link" href="#featured">Featured</a></li>
+      <li class="nav-item"><a class="nav-link" href="#categories-section">Categories</a></li>
+      <li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+      <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</div>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+<div class="container">
+  <h1 class="display-4 fw-bold">E-Learning HUB</h1>
+  <p class="lead">Engineering Learning Center for Future Innovators</p>
+  <p class="mb-4">Learn engineering concepts, design principles, CAD skills, and project-based problem solving.</p>
+  <a href="#featured" class="btn btn-accent btn-lg">Start Learning</a>
+</div>
+</section>
+
+<!-- Introduction Section -->
+<section id="introduction">
+	<div class="container">
+	  <h2 class="section-title">Introduction</h2>
+	  <p>
+	    E-Learning HUB is a single-page educational resource hub designed for students who want to understand
+	    engineering in a simple, practical, and beginner-friendly way. This platform provides learning sections,
+	    featured topics, engineering categories, and sample resources for self-paced study.
+	  </p>
+	</div>
+</section>
+
+<!-- Featured Section -->
+<section id="featured">
+	<div class="container">
+	  <h2 class="section-title text-center">Featured Engineering Courses</h2>
+	  <div class="row g-4 mt-4">
+
+	    <div class="col-md-4">
+	      <div class="card">
+	        <img src="https://images.pexels.com/photos/3862627/pexels-photo-3862627.jpeg" class="card-img-top" alt="Mechanical Design Basics">
+	        <div class="card-body">
+	          <h5 class="card-title">Mechanical Design Basics</h5>
+	          <p class="card-text">Learn the fundamentals of machine parts, materials, measurements, and design thinking.</p>
+	          <a href="#resources" class="btn btn-accent">Read More</a>
+	        </div>
+	      </div>
+	    </div>
+
+	    <div class="col-md-4">
+	      <div class="card">
+	        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="CAD Drafting">
+	        <div class="card-body">
+	          <h5 class="card-title">CAD & Drafting</h5>
+	          <p class="card-text">Explore technical drawing, 2D drafting, 3D modeling, and engineering visualization.</p>
+	          <a href="#resources" class="btn btn-accent">Read More</a>
+	        </div>
+	      </div>
+	    </div>
+
+	    <div class="col-md-4">
+	      <div class="card">
+	        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Electrical Fundamentals">
+	        <div class="card-body">
+	          <h5 class="card-title">Electrical Fundamentals</h5>
+	          <p class="card-text">Understand circuits, voltage, current, resistance, and basic electrical systems.</p>
+	          <a href="#resources" class="btn btn-accent">Read More</a>
+	        </div>
+	      </div>
+	    </div>
+
+	  </div>
+	</div>
+</section>
+
+<!-- Categories Section -->
+<section id="categories-section">
+	<div class="container">
+	  <h2 class="section-title text-center">Browse Engineering Categories</h2>
+	  <p class="text-center">
+	    Choose from different engineering fields and start learning based on your interest.
+	  </p>
+	</div>
+</section>
+
+<!-- Category Listings -->
+<section id="categories">
+	<div class="container">
+	  <div class="row g-4">
+
+	    <div class="col-sm-6 col-lg-4">
+	      <div class="card category-card p-3">
+	        <h5>Mechanical Engineering</h5>
+	        <p>Machines, engines, materials, and mechanical systems.</p>
+	        <a href="#resources" class="btn btn-accent">View Resource</a>
+	      </div>
+	    </div>
+
+	    <div class="col-sm-6 col-lg-4">
+	      <div class="card category-card p-3">
+	        <h5>Civil Engineering</h5>
+	        <p>Structures, construction, buildings, and infrastructure.</p>
+	        <a href="#resources" class="btn btn-accent">View Resource</a>
+	      </div>
+	    </div>
+
+	    <div class="col-sm-6 col-lg-4">
+	      <div class="card category-card p-3">
+	        <h5>Electrical Engineering</h5>
+	        <p>Circuits, power systems, electronics, and electrical safety.</p>
+	        <a href="#resources" class="btn btn-accent">View Resource</a>
+	      </div>
+	    </div>
+
+	    <div class="col-sm-6 col-lg-4">
+	      <div class="card category-card p-3">
+	        <h5>CAD & 3D Design</h5>
+	        <p>Drafting, modeling, rendering, and design documentation.</p>
+	        <a href="#resources" class="btn btn-accent">View Resource</a>
+	      </div>
+	    </div>
+
+	    <div class="col-sm-6 col-lg-4">
+	      <div class="card category-card p-3">
+	        <h5>Engineering Math</h5>
+	        <p>Algebra, trigonometry, calculus, and problem-solving basics.</p>
+	        <a href="#resources" class="btn btn-accent">View Resource</a>
+	      </div>
+	    </div>
+
+	    <div class="col-sm-6 col-lg-4">
+	      <div class="card category-card p-3">
+	        <h5>Project Management</h5>
+	        <p>Planning, teamwork, scheduling, and engineering project control.</p>
+	        <a href="#resources" class="btn btn-accent">View Resource</a>
+	      </div>
+	    </div>
+
+	  </div>
+	</div>
+</section>
+
+<!-- Sample Resources -->
+<section id="resources">
+	<div class="container">
+	  <h2 class="section-title text-center">Sample Resources</h2>
+	  <div class="row g-4 mt-4">
+
+	    <div class="col-md-4">
+	      <div class="card p-4">
+	        <h5>Engineering Notes</h5>
+	        <p>Short and simple notes about formulas, concepts, and definitions.</p>
+	      </div>
+	    </div>
+
+	    <div class="col-md-4">
+	      <div class="card p-4">
+	        <h5>Practice Problems</h5>
+	        <p>Problem-solving activities to help students apply what they learned.</p>
+	      </div>
+	    </div>
+
+	    <div class="col-md-4">
+	      <div class="card p-4">
+	        <h5>Video Tutorials</h5>
+	        <p>Beginner-friendly video lessons for visual and step-by-step learning.</p>
+	      </div>
+	    </div>
+
+	  </div>
+	</div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+	<div class="container">
+	  <h2 class="section-title">About E-Learning HUB</h2>
+	  <p>
+	    E-Learning HUB was created as an educational static web application for engineering students and beginners.
+	    It aims to organize important engineering topics into one clean, responsive, and easy-to-navigate resource hub.
+	  </p>
+
+	  <div id="mission" class="mt-5">
+	    <h3 class="section-title">Mission Statement</h3>
+	    <p>
+	      Our mission is to make engineering education simple, accessible, and practical by providing organized
+	      learning materials that support students in building strong technical foundations.
+	    </p>
+	  </div>
+	</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+	<div class="container">
+	  <h2 class="section-title text-center">Contact Information</h2>
+
+	  <div class="row justify-content-center">
+	    <div class="col-md-6">
+	      <p><strong>Email:</strong> elearninghub@example.com</p>
+	      <p><strong>Phone:</strong> 123-456-7890</p>
+
+	      <form>
+	        <div class="mb-3">
+	          <label class="form-label">Full Name</label>
+	          <input type="text" class="form-control" placeholder="Enter your name">
+	        </div>
+
+	        <div class="mb-3">
+	          <label class="form-label">Email Address</label>
+	          <input type="email" class="form-control" placeholder="Enter your email">
+	        </div>
+
+	        <div class="mb-3">
+	          <label class="form-label">Message</label>
+	          <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+	        </div>
+
+	        <button type="submit" class="btn btn-accent w-100">Send Message</button>
+	      </form>
+	    </div>
+	  </div>
+
+	</div>
+</section>
+
+<footer>
+	<p class="mb-0">&copy; 2026 E-Learning HUB. All Rights Reserved.</p>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
